@@ -3,7 +3,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
 
 :root {
-  --bg-dark: #08080f;
+  --bg-dark: #004400;
   --bg-card: rgba(20, 20, 35, 0.55);
   --bg-card-hover: rgba(28, 28, 48, 0.75);
   --border-light: rgba(255, 255, 255, 0.08);
