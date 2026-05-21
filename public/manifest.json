@@ -1,0 +1,24 @@
+{
+  "short_name": "GestãoInteligente",
+  "name": "GestãoInteligente - Gestão Comercial SaaS",
+  "description": "Sistema de gestão comercial inteligente para comércios e controle de assinaturas.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0a0a0f",
+  "theme_color": "#0a0a0f",
+  "display": "standalone",
+  "orientation": "portrait"
+}

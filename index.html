@@ -1,46 +1,17 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Test ONE - Modern Vercel Deployment</title>
-    <meta name="description" content="Um site moderno e responsivo preparado para deploy na Vercel.">
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
-</head>
-<body>
-    <div class="background-effects">
-        <div class="glow-orb orb-1"></div>
-        <div class="glow-orb orb-2"></div>
-    </div>
-
-    <main class="glass-container">
-        <header>
-            <h1 class="title">Test <span class="highlight">ONE</span></h1>
-        </header>
-        
-        <section class="content">
-            <p>Seu repositório está pronto!</p>
-            <h2>Este site está preparado para rodar na <strong>Vercel</strong>.</h2>
-            <p class="subtitle">Criado com design moderno, glassmorfismo e animações fluidas.</p>
-            
-            <div class="action-buttons">
-                <a href="https://vercel.com/new" target="_blank" class="btn primary">Fazer Deploy Agora</a>
-                <a href="https://github.com/instadaloja1k1-ai/TestONE" target="_blank" class="btn secondary">Ver Repositório</a>
-            </div>
-        </section>
-    </main>
-
-    <script>
-        // Adicionando uma pequena interação com o movimento do mouse
-        document.addEventListener("mousemove", (e) => {
-            const orbs = document.querySelectorAll('.glow-orb');
-            const x = e.clientX / window.innerWidth;
-            const y = e.clientY / window.innerHeight;
-
-            orbs[0].style.transform = `translate(${x * 50}px, ${y * 50}px)`;
-            orbs[1].style.transform = `translate(-${x * 50}px, -${y * 50}px)`;
-        });
-    </script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0a0f" />
+    <meta name="description" content="GestãoInteligente - Sistema PWA de gestão comercial integrada com painel SaaS e controle de mensalidades." />
+    <link rel="manifest" href="/manifest.json" />
+    <title>GestãoInteligente - Gestão Comercial SaaS</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
+
